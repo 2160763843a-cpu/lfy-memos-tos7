@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Memos（社区打包版）"
+auth = "LFY"
+descript = "轻量级自托管笔记与个人时间线服务，支持 Markdown 编辑、标签管理与灵活分享，所有数据存储在本地 NAS 中。本应用由第三方开发者基于开源项目 Memos（MIT 许可证）打包，非官方出品。上游项目：https://github.com/usememos/memos"
+release_note = "1. 首次发布，基于上游多架构镜像 neosmemo/memos:26.11.3 打包。</br>2. 默认以非 root 用户（UID/GID 10001）运行，数据持久化至应用数据目录。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine。默认通过端口 15230 访问（独立应用认证），首次打开请创建管理员账号。"
+
+[zh-hk]
+name = "Memos（社群打包版）"
+auth = "LFY"
+descript = "輕量級自託管筆記與個人時間線服務，支援 Markdown 編輯、標籤管理與靈活分享，所有資料儲存在本地 NAS 中。本應用由第三方開發者基於開源專案 Memos（MIT 授權條款）打包，非官方出品。上游專案：https://github.com/usememos/memos"
+release_note = "1. 首次發佈，基於上游多架構映像 neosmemo/memos:26.11.3 打包。</br>2. 預設以非 root 使用者（UID/GID 10001）執行，資料持久化至應用資料目錄。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine。預設透過連接埠 15230 存取（獨立應用認證），首次開啟請建立管理員帳號。"
+
+[en-us]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[ko-kr]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[ja-jp]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[de-de]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[fr-fr]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[it-it]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[es-es]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[hu-hu]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[pl-pl]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[tr-tr]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[ru-ru]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[pt-pt]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[cs-cz]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[da-dk]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[nl-nl]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[nb-no]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[sv-se]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[el-gr]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[ro-ro]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[th-th]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[vi-vn]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[id-id]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[ar-sa]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."
+
+[he-il]
+name = "Memos (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted note-taking and personal timeline app with Markdown support, tags, and flexible sharing, keeping all data on your NAS. Unofficial third-party package based on the open-source Memos project (MIT License). Upstream: https://github.com/usememos/memos"
+release_note = "1. Initial release packaged from upstream multi-arch image neosmemo/memos:26.11.3.</br>2. Runs as non-root user (UID/GID 10001) with persistent local storage."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Accessible on port 15230 with Memos built-in authentication; create the first admin account on initial visit."

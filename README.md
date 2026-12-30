@@ -68,7 +68,7 @@ Memos 是一款轻量级、注重隐私的自托管笔记与个人时间线服�
 
 - 打包维护者：LFY
 - 售后联系邮箱：2160763843a@gmail.com
-- 打包仓库 Issue：`<https://github.com/your-username/lfy-memos-tos7/issues>`
+- 打包仓库 Issue：`<https://github.com/2160763843a-cpu/lfy-memos-tos7/issues>`
 - 上游项目文档：<https://usememos.com/docs>
 - 上游项目仓库：<https://github.com/usememos/memos>
 

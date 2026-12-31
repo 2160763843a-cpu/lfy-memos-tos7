@@ -91,3 +91,9 @@ measures, third-party sharing, deletion channel):
 https://github.com/2160763843a-cpu/lfy-memos-tos7/blob/main/PRIVACY.md
 
 Third-party API disclosure: No third-party APIs are called by default.
+
+## 审核整改说明（清单 TOS-APP-CL-20261231-01）
+
+- C10/C2：源码仓库公开，README 完整；上游 MIT 许可证全文见 LICENSE，应用名为 Memos (Community)，图标自绘，与上游无隶属关系。
+- C3/C4/C5/C6：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-memos-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；应用默认不向第三方上传数据，实际行为与声明一致。
+- T1（CVE）：2026-12-31 以 Trivy 0.69.3 扫描官方镜像 neosmemo/memos:26.11.3，共 6 个 HIGH（golang.org/x/net CVE-2026-97044 及 Go stdlib CVE-2026-97048/97049/97050/97053 等），均需上游以新版 Go 重新构建修复；本包原样引用官方镜像不做修改，将在上游发布修复版本后第一时间升级。部署于局域网、非 root（10001:10001）运行，未修复前请勿直接暴露公网。

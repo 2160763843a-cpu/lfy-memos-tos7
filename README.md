@@ -83,3 +83,11 @@ Memos 是一款轻量级、注重隐私的自托管笔记与个人时间线服�
 
 - 本打包配置与说明文档采用 **MIT License** 发布。
 - 上游应用 **Memos**（Copyright (c) 2025 Memos, <https://github.com/usememos/memos>）同样采用 **MIT License** 开源，版权归上游项目作者与贡献者所有。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-memos-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: No third-party APIs are called by default.
